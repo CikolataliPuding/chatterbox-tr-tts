@@ -1,0 +1,4 @@
+Bilgisayarın şu an gerçekten donanımda mı çalışıyor? [0.6] Yoksa bir simülasyonun içinde mi?
+
+2006 yılında Joanna Rutkowska, [0.3] Blue Pill adında bir saldırı tanıttı.
+Fikir basit ama ürkütücüydü. [0.4] İşletim sistemini, hiç fark ettirmeden bir sanal makineye taşımak.

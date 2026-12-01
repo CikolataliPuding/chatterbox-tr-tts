@@ -1,0 +1,53 @@
+# esuc0des telaffuz sözlüğü
+# Biçim:  yazılış = okunuş
+# - Küçük harfli kurallar kelime başına uyar ve ekleri kapsar: "hack = hek" -> hacklendi -> heklendi
+# - TAMAMI BÜYÜK harfli kurallar (kısaltmalar) sadece tam kelimeye uyar: "SMS = es em es"
+# Beğenmediğin okunuşu değiştir, yeni terimleri alta ekle.
+
+# --- saldırılar ve güvenlik
+hacker = hekır
+hack = hek
+credential stuffing = kredenşıl stafing
+phishing = fişing
+malware = melveır
+ransomware = rensımveır
+exploit = eksploit
+rootkit = rutkit
+firewall = fayırvol
+hypervisor = haypırvayzır
+payload = peylod
+zero-day = ziro dey
+backdoor = bekdor
+
+# --- genel yazılım
+software = softveır
+hardware = hardveır
+kernel = körnıl
+server = sörvır
+cloud = klaud
+update = apdeyt
+browser = brauzır
+debug = dibag
+deploy = diploy
+framework = freymvörk
+open source = opın sors
+Linux = Linuks
+Windows = Vindovs
+Google = Gugıl
+GitHub = Githab
+Wi-Fi = vay fay
+mail = meyl
+
+# --- kısaltmalar (kendi okuyuşuna göre değiştir)
+SMS = es em es
+SIM = sim
+API = ey pi ay
+VPN = vi pi en
+CPU = si pi yu
+GPU = ci pi yu
+AI = yapay zeka
+
+# --- özel isimler
+# Whisper ölçümü (NOTLAR.md, 2026-11-25): soyad 3/5 → 5/5 doğru duyuldu.
+rutkowska = rutkovska
+# "Blue Pill" için "blu pil" denendi, fark çıkmadı (5/10 vs 2/5); kural eklenmedi.

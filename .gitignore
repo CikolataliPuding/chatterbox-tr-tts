@@ -1,0 +1,19 @@
+# Sanal ortam ve Python önbelleği
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Üretilen çıktılar
+cikti/
+
+# Ses dosyaları (referans ve oda sesi kişisel veri; hiçbiri git'e girmez)
+*.wav
+*.m4a
+*.mp3
+*.flac
+*.ogg
+
+# Kişisel / yerel dosyalar (klasör yolları, makineye özel ayarlar)
+CLAUDE.md
+.claude/
