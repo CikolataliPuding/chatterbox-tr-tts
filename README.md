@@ -121,6 +121,10 @@ Deney betikleri (`deney_*.py`) çok tohumlu, ablasyon tarzı çalışır; her ko
 Bu araç **kendi sesini** klonlamak için yapıldı. Başkasının sesini izni olmadan klonlama ve kimseyi taklit etmek için kullanma.
 Chatterbox her çıktıya duyulmayan bir filigran (Resemble AI Perth) ekler.
 
+## Lisans
+
+[MIT](LICENSE). Kullanılan modellerin ve kütüphanelerin kendi lisansları geçerlidir (Chatterbox ve Whisper da MIT lisanslıdır).
+
 ## Teşekkür
 
 - [Chatterbox](https://github.com/resemble-ai/chatterbox) — Resemble AI
